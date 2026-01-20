@@ -1,0 +1,21 @@
+{
+  "database_summary": {
+    "raw_enrolment": 1006029,
+    "raw_demographic": 2071700,
+    "raw_biometric": 1861108,
+    "processed_enrolment": 983072,
+    "processed_demographic": 1598099,
+    "processed_biometric": 1766212,
+    "statistical_analysis": 5,
+    "geographic_analysis": 0,
+    "temporal_analysis": 0,
+    "key_insights": 0,
+    "anomalies": 0,
+    "visualizations": 5,
+    "database_size_mb": 577.23
+  },
+  "key_insights": [],
+  "top_states": [],
+  "temporal_patterns": [],
+  "statistical_summary": []
+}
