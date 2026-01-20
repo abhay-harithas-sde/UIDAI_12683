@@ -47,11 +47,11 @@ ENV/
 ehthumbs.db
 Thumbs.db
 
-# Large Data Files (keep structure but not huge datasets)
-# Uncomment if datasets are too large for GitHub
-# DATASET/
-# data/raw/*.csv
-# data/processed/*.csv
+# Large Data Files - Excluded for GitHub
+# Keep structure but exclude large datasets
+DATASET/
+data/processed/real_*.csv
+database/uidai_hackathon.db
 
 # Database backups (keep main db, exclude backups)
 database/backup_*.db
